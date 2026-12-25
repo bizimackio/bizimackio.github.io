@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>密挑浏览器_密挑浏览器轻量极速版_隐私安全的国产浏览器</title>
+<meta name="description" content="密挑浏览器是一款轻量极速、隐私优先的国产浏览器，主打无广告干扰、多标签管理、智能搜索与网页翻译，兼顾深度阅读与安全防护，适配手机与电脑全端使用。">
+<meta name="keywords" content="密挑浏览器,轻量浏览器,隐私浏览器,国产浏览器,极速浏览器">
+<meta name="author" content="密挑浏览器">
+<meta property="og:title" content="密挑浏览器_密挑浏览器轻量极速版_隐私安全的国产浏览器">
+<meta property="og:description" content="轻量极速、隐私优先的国产浏览器，无广告干扰、多标签管理、智能搜索与翻译，全端适配。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e3a8a'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%2360a5fa' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23fbbf24'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1e3a8a;
+  --brand-2:#2563eb;
+  --accent:#f59e0b;
+  --accent-2:#fbbf24;
+  --ink:#0f172a;
+  --ink-2:#334155;
+  --muted:#64748b;
+  --line:#dbe3f0;
+  --bg:#f5f8fd;
+  --bg-2:#eaf1fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,58,138,.10);
+  --shadow-lg:0 20px 50px rgba(30,58,138,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#f7faff 0%,#eef4fc 100%);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:#bfdbfe;color:var(--ink)}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo svg{width:34px;height:34px;flex:0 0 auto}
+.logo span{white-space:nowrap}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;transition:.25s;
+}
+nav.main a:hover{background:var(--bg-2);color:var(--brand);text-decoration:none}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:3.4rem 0 3rem}
+.hero::before{
+  content:"";position:absolute;inset:-20% -10% auto auto;width:60vw;height:60vw;max-width:700px;max-height:700px;
+  background:radial-gradient(circle at 30% 30%,rgba(37,99,235,.20),transparent 62%);border-radius:50%;pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;left:-8%;bottom:-25%;width:46vw;height:46vw;max-width:560px;max-height:560px;
+  background:radial-gradient(circle at 60% 40%,rgba(245,158,11,.18),transparent 62%);border-radius:50%;pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(37,99,235,.10);color:var(--brand);
+  padding:.32rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.6px;
+}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.24;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand-2)}
+.lede{color:var(--ink-2);font-size:1.03rem;max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  border-radius:12px;padding:.8rem 1.4rem;font-weight:700;font-size:.98rem;border:0;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(30,58,138,.28)}
+.btn-primary:hover{background:#16295f;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);background:var(--bg-2);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+.hero-visual{position:relative}
+.device{
+  background:linear-gradient(160deg,#1e3a8a,#2563eb 60%,#3b82f6);
+  border-radius:22px;padding:1.1rem;box-shadow:var(--shadow-lg);
+}
+.device-bar{display:flex;gap:.4rem;margin-bottom:.8rem}
+.device-bar i{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.5);display:block}
+.device-screen{background:#fff;border-radius:14px;padding:1rem;min-height:250px}
+.device-screen .addr{
+  background:var(--bg-2);border-radius:999px;padding:.45rem .9rem;font-size:.8rem;
+  color:var(--muted);display:flex;align-items:center;gap:.5rem;
+}
+.tabs{display:flex;gap:.4rem;margin:.75rem 0}
+.tabs span{font-size:.74rem;background:var(--bg-2);color:var(--ink-2);padding:.28rem .6rem;border-radius:8px}
+.tabs span.on{background:var(--brand);color:#fff}
+.bars{display:grid;gap:.55rem;margin-top:.6rem}
+.bars div{height:11px;border-radius:6px;background:linear-gradient(90deg,#dbeafe,#eff6ff)}
+.bars div:nth-child(1){width:88%}
+.bars div:nth-child(2){width:72%}
+.bars div:nth-child(3){width:93%}
+.bars div:nth-child(4){width:60%;background:linear-gradient(90deg,#fde68a,#fef3c7)}
+
+/* Section basics */
+section{padding:3.2rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head .tag{color:var(--brand-2);font-weight:800;font-size:.8rem;letter-spacing:1.2px}
+h2{font-size:clamp(1.45rem,2.8vw,2rem);margin:.4rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.12rem;margin:.2rem 0 .5rem}
+
+/* Features */
+.features{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdbfe}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(37,99,235,.10);color:var(--brand);font-weight:800;margin-bottom:.8rem;font-size:1.05rem;
+}
+.card p{color:var(--ink-2);margin:0;font-size:.95rem}
+
+/* Filter list */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.chip{
+  background:#fff;border:1.5px solid var(--line);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 220px;padding:.7rem 1rem;border-radius:12px;border:1.5px solid var(--line);
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-row input:focus{border-color:var(--brand-2)}
+.list-card{display:grid;gap:1rem}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:.25s;
+}
+.item:hover{border-color:#bfdbfe;box-shadow:var(--shadow)}
+.item .thumb{
+  flex:0 0 76px;width:76px;height:76px;border-radius:12px;overflow:hidden;
+  background:var(--bg-2);display:grid;place-items:center;font-weight:800;color:var(--brand);
+}
+.item .body{flex:1 1 auto;min-width:0}
+.item .meta{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
+.item .meta span{background:var(--bg-2);padding:.1rem .55rem;border-radius:6px}
+.item .actions{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap}
+.mini{
+  background:var(--bg-2);border:0;border-radius:9px;padding:.38rem .8rem;font-size:.8rem;
+  color:var(--ink-2);cursor:pointer;font-weight:600;transition:.2s;
+}
+.mini:hover{background:#dbeafe;color:var(--brand)}
+.mini.on{background:var(--brand);color:#fff}
+.mini.liked{background:#fee2e2;color:#b91c1c}
+.empty{color:var(--muted);text-align:center;padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Story / two column */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);
+}
+.panel ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.95rem}
+.panel li{margin-bottom:.5rem}
+.image-frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:var(--bg-2)}
+.image-frame img{width:100%;aspect-ratio:16/11;object-fit:cover}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+  transition:.25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:800;color:#bfdbfe;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step b{display:block;color:var(--brand);margin-bottom:.3rem}
+.step span{font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{max-width:52rem;margin:0 auto;display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;transition:.25s;
+}
+details[open]{border-color:#bfdbfe;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;
+  font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-weight:800;font-size:1.15rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink-2);font-size:.94rem;margin:.7rem 0 0}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(135deg,#1e3a8a,#2563eb);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:1.5rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:rgba(255,255,255,.86);margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.75rem 1rem;border-radius:12px;border:0;font-size:.95rem;
+}
+.cta-form button{background:var(--accent);color:#422006;font-weight:800;border:0;border-radius:12px;padding:.75rem 1.3rem;cursor:pointer;transition:.25s}
+.cta-form button:hover{background:var(--accent-2);transform:translateY(-2px)}
+.form-msg{font-size:.86rem;color:#fde68a;margin-top:.6rem;min-height:1.2em}
+
+/* Footer */
+footer.site{background:#0f1d3d;color:#c7d5ee;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer.site a{color:#c7d5ee;font-size:.9rem}
+footer.site a:hover{color:#fff}
+.foot-about p{font-size:.9rem;color:#9db2d6;margin:.6rem 0 0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fa6cc;
+}
+
+/* Toast & back-to-top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .two-col{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.75rem .9rem}
+  .hero{padding:2.2rem 0 2rem}
+  .hero-stats{gap:1.2rem}
+  .stat b{font-size:1.25rem}
+  section{padding:2.4rem 0}
+  .grid-3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .item{flex-direction:column}
+  .item .thumb{width:100%;height:96px;flex:0 0 auto}
+  .cta-band{padding:1.5rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"密挑浏览器",
+      "url":"https://www.mibrowser.example/",
+      "description":"密挑浏览器是一款轻量极速、隐私优先的国产浏览器，主打无广告干扰、多标签管理、智能搜索与网页翻译。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "@id":"#brand",
+      "name":"密挑浏览器",
+      "slogan":"轻量极速，隐私优先",
+      "logo":"https://www.mibrowser.example/logo.png"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"密挑浏览器是否免费使用？","acceptedAnswer":{"@type":"Answer","text":"密挑浏览器个人版免费下载使用，基础搜索、多标签管理、翻译与广告拦截功能全部开放，无需注册即可浏览。"}},
+        {"@type":"Question","name":"密挑浏览器如何保护隐私？","acceptedAnswer":{"@type":"Answer","text":"密挑浏览器默认屏蔽第三方追踪脚本与常见广告资源，支持无痕窗口、Cookie 自动清理与本地加密同步，浏览记录不上传云端。"}},
+        {"@type":"Question","name":"轻量浏览器适合老旧电脑吗？","acceptedAnswer":{"@type":"Answer","text":"密挑浏览器安装包体积小、内存占用低，在 4GB 内存的老旧电脑上也能流畅打开多标签页面。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap head-bar">
+    <a class="logo" href="#top" aria-label="密挑浏览器首页">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1e3a8a"/><circle cx="32" cy="32" r="17" fill="none" stroke="#60a5fa" stroke-width="5"/><circle cx="32" cy="32" r="6" fill="#fbbf24"/></svg>
+      <span>密挑浏览器</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features" aria-current="true">核心能力</a></li>
+        <li><a href="#picks">精选专题</a></li>
+        <li><a href="#story">隐私理念</a></li>
+        <li><a href="#start">上手体验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">轻量 · 极速 · 隐私优先</p>
+      <h1 id="heroTitle">密挑浏览器，<em>把浏览还给速度与安心</em></h1>
+      <p class="lede">密挑浏览器是一款面向中文用户的轻量浏览器，启动快、占用低，默认拦掉广告与追踪脚本，让你在电脑和手机上都能用更少的时间找到更对的内容。智能搜索、多标签管理、网页翻译与深度阅读模式，一次装好，长期顺手。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#start">立即了解上手方式</a>
+        <a class="btn btn-ghost" href="#picks">查看精选专题</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>0.9s</b><span>冷启动平均耗时</span></div>
+        <div class="stat"><b>128MB</b><span>十标签内存占用</span></div>
+        <div class="stat"><b>97%</b><span>常见广告资源拦截</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="device">
+        <div class="device-bar"><i></i><i></i><i></i></div>
+        <div class="device-screen">
+          <div class="addr">🔒 search.mibrowser.example — 安全连接</div>
+          <div class="tabs"><span class="on">阅读</span><span>工具</span><span>资讯</span><span>+</span></div>
+          <div class="bars"><div></div><div></div><div></div><div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features" id="features" aria-labelledby="featTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag">CORE ABILITIES</p>
+      <h2 id="featTitle">密挑浏览器的六项核心能力</h2>
+      <p>轻量浏览器并不等于功能简陋。密挑浏览器把高频操作收进最短路径，减少点击层级，也减少无关信息的打扰，让日常查阅与资料收集更连贯。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="ico">⚡</div>
+        <h3>极速内核</h3>
+        <p>精简预加载与资源调度策略，打开新闻、文档与轻量站点时首屏更快呈现；标签页休眠机制让久开不用的页面自动让出内存。</p>
+      </article>
+      <article class="card">
+        <div class="ico">🛡</div>
+        <h3>隐私防护</h3>
+        <p>密挑浏览器默认屏蔽第三方追踪脚本与常见广告资源，支持无痕窗口、Cookie 自动清理，浏览记录只留在本机，不上传云端。</p>
+      </article>
+      <article class="card">
+        <div class="ico">🔎</div>
+        <h3>智能搜索</h3>
+        <p>地址栏兼作搜索框，支持关键词联想、站内直达与常用引擎切换；输入即给出候选，减少一次跳转和多一次等待。</p>
+      </article>
+      <article class="card">
+        <div class="ico">🗂</div>
+        <h3>多标签管理</h3>
+        <p>标签分组、侧边栏折叠、批量静音与固定标签一应俱全，桌面端可同时保持几十个页面的秩序感，找起来不费劲。</p>
+      </article>
+      <article class="card">
+        <div class="ico">🌐</div>
+        <h3>网页翻译与阅读</h3>
+        <p>遇到外文资料，一键切换双语对照；阅读模式自动抽取正文、放大字号并去掉干扰元素，长文章也能舒适看完。</p>
+      </article>
+      <article class="card">
+        <div class="ico">📱</div>
+        <h3>全端同步</h3>
+        <p>电脑与手机之间同步书签、标签与阅读进度，端到端加密传输；换设备继续看，不用重新找一遍刚才的页面。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="picks" aria-labelledby="picksTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag">CURATED TOPICS</p>
+      <h2 id="picksTitle">精选专题：关于轻量浏览器的实用笔记</h2>
+      <p>从标签管理到隐私设置，以下内容围绕密挑浏览器的日常使用场景整理，可按分类筛选，也可用关键词即时查找。</p>
+    </div>
+
+    <div class="search-row">
+      <label for="pickSearch" style="position:absolute;left:-9999px">搜索专题</label>
+      <input id="pickSearch" type="search" placeholder="输入关键词，例如：标签、隐私、翻译、同步" autocomplete="off">
+      <button class="mini" id="pickReset" type="button">重置</button>
+    </div>
+
+    <div class="filters" id="pickFilters" role="group" aria-label="专题分类筛选">
+      <button class="chip active" data-cat="all" type="button">全部</button>
+      <button class="chip" data-cat="speed" type="button">速度</button>
+      <button class="chip" data-cat="privacy" type="button">隐私</button>
+      <button class="chip" data-cat="tools" type="button">工具</button>
+      <button class="chip" data-cat="study" type="button">学习</button>
+    </div>
+
+    <div class="list-card" id="pickList">
+      <article class="item" data-cat="speed" data-text="轻量浏览器 启动速度 内核 冷启动 内存占用">
+        <div class="thumb" aria-hidden="true">01</div>
+        <div class="body">
+          <h3>为什么轻量浏览器的启动速度更值得关注</h3>
+          <p>每次打开浏览器都要等待，累积起来就是可观的时间成本。密挑浏览器通过减少常驻进程与延迟加载扩展的方式，把冷启动压到一秒以内，让查资料这件事更轻快。</p>
+          <div class="meta"><span>速度</span><span>2026-12-18</span></div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="128">👍 点赞 <b>128</b></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#picks">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item" data-cat="privacy" data-text="隐私浏览器 无痕 追踪脚本 广告拦截 Cookie">
+        <div class="thumb" aria-hidden="true">02</div>
+        <div class="body">
+          <h3>隐私浏览器如何做到“默认就安全”</h3>
+          <p>与其让用户在设置里逐项勾选，密挑浏览器把隐私保护前置到默认状态：追踪脚本拦截、Cookie 到期清理、权限弹窗统一收口，打开页面就是干净的阅读环境。</p>
+          <div class="meta"><span>隐私</span><span>2026-12-10</span></div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="96">👍 点赞 <b>96</b></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#picks">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item" data-cat="tools" data-text="多标签管理 标签分组 侧边栏 固定标签 浏览器">
+        <div class="thumb" aria-hidden="true">03</div>
+        <div class="body">
+          <h3>多标签管理的三条实用习惯</h3>
+          <p>固定高频标签、按项目分组、及时休眠，三步就能让密挑浏览器的标签栏保持清爽。侧边栏折叠后，正文区域可获得更多横向空间，长文档阅读更舒服。</p>
+          <div class="meta"><span>工具</span><span>2026-12-05</span></div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="74">👍 点赞 <b>74</b></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#picks">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item" data-cat="study" data-text="网页翻译 双语对照 阅读模式 学习资料 外文文献">
+        <div class="thumb" aria-hidden="true">04</div>
+        <div class="body">
+          <h3>双语对照与阅读模式：长资料查阅的好帮手</h3>
+          <p>外文资料不必整页硬啃。密挑浏览器的网页翻译支持双语对照，配合阅读模式抽出正文，字号与行距可调，连续读半小时眼睛也不容易累。</p>
+          <div class="meta"><span>学习</span><span>2026-11-28</span></div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="61">👍 点赞 <b>61</b></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#picks">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item" data-cat="tools" data-text="书签同步 加密 跨设备 手机 电脑 国产浏览器">
+        <div class="thumb" aria-hidden="true">05</div>
+        <div class="body">
+          <h3>跨设备书签同步的加密细节</h3>
+          <p>密挑浏览器的同步采用端到端加密，书签与标签在离开本机前已完成加密封装。电脑上收藏的资料，手机上打开即可继续阅读，过程无需额外登录第三方服务。</p>
+          <div class="meta"><span>工具</span><span>2026-11-20</span></div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="87">👍 点赞 <b>87</b></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#picks">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="pickEmpty" hidden>没有匹配的专题，换个关键词试试，或点击“重置”。</p>
+  </div>
+</section>
+
+<section id="story" aria-labelledby="storyTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag">OUR APPROACH</p>
+      <h2 id="storyTitle">密挑浏览器的产品理念：少一点打扰，多一点掌控</h2>
+      <p>我们相信浏览器是人与信息之间的通道，而不是广告的展位。密挑浏览器把资源用在真正影响体验的地方：更快的响应、更清晰的界面、更明确的隐私边界。</p>
+    </div>
+    <div class="two-col">
+      <div class="image-frame">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80" alt="密挑浏览器在笔记本电脑上打开多标签页面的使用场景" loading="lazy" width="1000" height="690">
+      </div>
+      <div class="panel">
+        <h3>三个坚持</h3>
+        <ul>
+          <li><strong>坚持轻量：</strong>不塞入与浏览无关的常驻模块，安装包与内存占用都保持克制，老旧设备同样能流畅使用。</li>
+          <li><strong>坚持隐私前置：</strong>拦截、清理、加密作为默认行为，用户不必成为设置专家也能获得基础防护。</li>
+          <li><strong>坚持中文友好：</strong>从输入法联想到站内直达，从翻译到阅读版式，都按中文使用习惯重新打磨。</li>
+        </ul>
+        <p style="color:var(--ink-2);font-size:.94rem;margin-top:1rem">同时，密挑浏览器保持开放：支持常见扩展与标准网页协议，不绑定特定搜索服务，用户可自行选择默认引擎与数据留存的尺度。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="start" aria-labelledby="startTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag">GET STARTED</p>
+      <h2 id="startTitle">四步完成密挑浏览器的首次配置</h2>
+      <p>新装浏览器不必重度设置，按下面四步走一遍，就能获得一个清爽、顺手、隐私可控的浏览环境。</p>
+    </div>
+    <div class="steps">
+      <article class="step"><b>选择默认引擎</b><span>首次启动时挑选常用搜索引擎，地址栏联想会随之调整，日常搜索少一次跳转。</span></article>
+      <article class="step"><b>开启广告拦截</b><span>拦截规则默认启用，可在工具栏查看拦截计数；遇到站点异常可临时关闭后重试。</span></article>
+      <article class="step"><b>整理标签习惯</b><span>把高频页面设为固定标签，其余按项目分组；空闲标签交给休眠机制自动释放内存。</span></article>
+      <article class="step"><b>配置同步加密</b><span>开启端到端加密同步后，书签与阅读进度在设备间流转，手机端也能接着看。</span></article>
+    </div>
+
+    <div class="cta-band" style="margin-top:2rem">
+      <div>
+        <h2>订阅密挑浏览器的使用指南</h2>
+        <p>留下邮箱，获取版本更新说明、标签管理技巧与隐私设置建议，每月一封，不做营销轰炸。</p>
+      </div>
+      <div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="your@email.com" required>
+          <button type="submit">订阅指南</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+      <p class="tag">FAQ</p>
+      <h2 id="faqTitle">关于密挑浏览器的常见问题</h2>
+      <p>把用户问得最多的几件事集中回答，点击标题即可展开。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>密挑浏览器是否免费使用？</summary>
+        <p>个人版免费下载使用，基础搜索、多标签管理、广告拦截与网页翻译功能全部开放，无需注册即可开始浏览；同步等需要账号的功能也提供免费额度。</p>
+      </details>
+      <details>
+        <summary>密挑浏览器如何保护我的隐私？</summary>
+        <p>默认拦截第三方追踪脚本与常见广告资源，支持无痕窗口与 Cookie 自动清理；浏览记录保留在本机，开启同步时数据先加密再上传，服务器无法直接读取内容。</p>
+      </details>
+      <details>
+        <summary>轻量浏览器适合老旧电脑吗？</summary>
+        <p>密挑浏览器安装包体积小、常驻进程少，在 4GB 内存的老旧电脑上同时打开十多个标签页仍能保持可用，标签休眠机制会进一步回收闲置页面资源。</p>
+      </details>
+      <details>
+        <summary>网页翻译和阅读模式能不能一起用？</summary>
+        <p>可以。翻译后进入阅读模式，正文会按当前语言排版输出，字号、行距与背景色可调，双语对照时两栏宽度也可手动分配。</p>
+      </details>
+      <details>
+        <summary>手机端和电脑端的数据怎么同步？</summary>
+        <p>在同一账号下开启同步，密挑浏览器会把书签、标签和阅读进度以端到端加密方式在设备间传递。更换设备时先登录即完成拉取，无需手动导出文件。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <div class="logo" style="color:#fff">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2563eb"/><circle cx="32" cy="32" r="17" fill="none" stroke="#93c5fd" stroke-width="5"/><circle cx="32" cy="32" r="6" fill="#fbbf24"/></svg>
+          <span>密挑浏览器</span>
+        </div>
+        <p>轻量极速、隐私优先的国产浏览器。让每一次打开网页，都更快、更安静、更安心。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#story">隐私理念</a></li>
+          <li><a href="#start">上手体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#picks">精选专题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">使用帮助</a></li>
+          <li><a href="#start">更新说明</a></li>
+          <li><a href="#start">订阅指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 密挑浏览器 · 保留所有权利</span>
+      <span>密挑浏览器 · 轻量浏览器 · 隐私浏览器 · 国产浏览器</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* Active nav highlight on scroll */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var y = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= y) idx = i; });
+    navLinks.forEach(function(a, i){ a.setAttribute('aria-current', i === idx ? 'true' : 'false'); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Topic filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#pickFilters .chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#pickList .item'));
+  var search = document.getElementById('pickSearch');
+  var reset = document.getElementById('pickReset');
+  var empty = document.getElementById('pickEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(it){
+      var catOk = (currentCat === 'all') || (it.dataset.cat === currentCat);
+      var textOk = !q || (it.dataset.text + ' ' + it.textContent.toLowerCase()).indexOf(q) !== -1;
+      var show = catOk && textOk;
+      it.hidden = !show;
+      if(show) visible++;
+    });
+    empty.hidden = visible !== 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  reset.addEventListener('click', function(){
+    search.value = '';
+    currentCat = 'all';
+    chips.forEach(function(x){ x.classList.toggle('active', x.dataset.cat === 'all'); });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* Like / favourite / copy */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked'); b.textContent = n - 1; showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked'); b.textContent = n + 1; showToast('感谢点赞，已记录反馈');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在专题页查看' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.origin + location.pathname + (btn.dataset.link || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前环境不支持一键复制');
+      }
+    });
+  });
+
+  /* Subscription form */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，使用指南将发送至 ' + v + '。';
+    subForm.reset();
+    showToast('订阅成功');
+  });
+})();
+</script>
+</body>
+</html>
