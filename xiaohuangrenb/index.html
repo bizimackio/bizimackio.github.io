@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小黄人b站短片_小黄人短片合集_小黄人二创动画解析</title>
+<meta name="description" content="小黄人b站短片专区：汇集小黄人短片合集、二创动画解析与弹幕热梗，提供观看指南、创作者访谈与播放排行，带你读懂b站小黄人短片的魅力。">
+<meta name="keywords" content="小黄人b站短片,小黄人短片合集,小黄人二创动画,小黄人弹幕热梗,小黄人短片解析">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="小黄人b站短片_小黄人短片合集_小黄人二创动画解析">
+<meta property="og:description" content="小黄人b站短片专区：合集、解析、弹幕热梗与创作者访谈一网打尽。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小黄人b站短片",
+  "url":"https://www.minionsbshort.example/",
+  "description":"小黄人b站短片主题站，收录小黄人短片合集、二创动画解析与弹幕热梗解读。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-24"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"小黄人b站短片",
+  "url":"https://www.minionsbshort.example/",
+  "logo":"https://www.minionsbshort.example/logo.png"
+}
+</script>
+<style>
+:root{
+  --brand:#f2b705;
+  --brand-dark:#c98f00;
+  --brand-soft:#fff5d6;
+  --ink:#1c2334;
+  --ink-2:#3d4761;
+  --muted:#6b7690;
+  --line:#e2e7f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --accent:#2f6fed;
+  --accent-soft:#e8f0fe;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,35,52,.08);
+  --shadow-hover:0 16px 40px rgba(28,35,52,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,0.55vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3{margin:0;line-height:1.3;font-weight:800;letter-spacing:.2px}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.topbar{background:var(--ink);color:#cfd7ea;font-size:.8rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar strong{color:var(--brand)}
+
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.18rem;color:var(--ink)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:radial-gradient(circle at 32% 30%,#ffe57a,var(--brand) 62%,var(--brand-dark));
+  display:grid;place-items:center;color:#3a2c00;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(242,183,5,.4);
+}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--ink)}
+.nav-links a.active{background:var(--ink);color:var(--brand)}
+.burger{
+  display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;
+  border-radius:12px;cursor:pointer;padding:0;place-items:center;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:3px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(242,183,5,.35),transparent 60%),
+    radial-gradient(700px 380px at 4% 110%,rgba(47,111,237,.18),transparent 62%),
+    linear-gradient(160deg,#ffffff,#eef3fd 70%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  padding:.3rem .85rem;border-radius:999px;font-size:.8rem;color:var(--muted);margin-bottom:1rem;
+}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--brand);display:inline-block}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:var(--brand-dark);background:linear-gradient(transparent 62%,rgba(242,183,5,.42) 62%)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.2vw + .7rem,1.12rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#3a2c00;box-shadow:0 8px 22px rgba(242,183,5,.42)}
+.btn-primary:hover{background:#ffc922;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--ink);transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.hero-media{position:relative}
+.hero-media img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:16px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;font-size:.85rem;
+}
+.hero-badge b{display:block;font-size:1.1rem;color:var(--brand-dark)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.8rem,4vw,2.8rem)}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;transition:.22s}
+.stat:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px);border-color:rgba(242,183,5,.55)}
+.stat b{display:block;font-size:clamp(1.2rem,2vw,1.6rem);color:var(--ink)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* ---------- section ---------- */
+section{padding:clamp(2.4rem,5.6vw,4.2rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-dark);background:var(--brand-soft);padding:.25rem .7rem;border-radius:8px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.6rem}
+.sec-head p{color:var(--muted);margin:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(242,183,5,.6)}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e9eef8}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.thumb .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,35,52,.82);color:#fff;
+  font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.thumb .dur{
+  position:absolute;bottom:.7rem;right:.7rem;background:rgba(28,35,52,.82);color:#fff;
+  font-size:.72rem;padding:.15rem .5rem;border-radius:6px;
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem}
+.card-body p{font-size:.88rem;color:var(--muted);margin:0}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--muted);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.pill{background:var(--accent-soft);color:#1f4bb8;padding:.12rem .55rem;border-radius:999px;font-size:.74rem}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--brand);border-color:var(--ink)}
+.search-box{position:relative;flex:1;min-width:180px;max-width:300px;margin-left:auto}
+.search-box input{
+  width:100%;padding:.5rem .9rem .5rem 2.2rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;
+}
+.empty-hint{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  text-align:center;color:var(--muted);background:#fff;
+}
+.empty-hint.show{display:block}
+
+/* likes / favourites */
+.act-row{display:flex;gap:.6rem;margin-top:.6rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);
+  transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.liked{background:#fff2f2;border-color:#f0a9a9;color:#c93b3b}
+.act.saved{background:#fff8df;border-color:var(--brand);color:var(--brand-dark)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;display:flex;flex-direction:column;gap:1.2rem}
+.timeline::before{content:"";position:absolute;left:6px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent-soft))}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{font-size:1rem;margin-bottom:.25rem}
+.tl-item time{font-size:.78rem;color:var(--brand-dark);font-weight:700}
+.tl-item p{font-size:.88rem;color:var(--muted);margin:.3rem 0 0}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s}
+.faq-item:hover{border-color:rgba(242,183,5,.6)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q .ico{color:var(--brand-dark);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding-inline:1.15rem}
+.faq-a p{font-size:.9rem;color:var(--muted);padding-bottom:1rem;margin:0}
+
+/* quote / topic cloud */
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-item{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;
+  font-size:.82rem;color:var(--ink-2);
+}
+.tag-item b{color:var(--brand-dark)}
+
+/* cta */
+.cta{
+  background:linear-gradient(140deg,var(--ink),#2b3550 60%,#3a4a72);
+  color:#e8eefc;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:#fff;margin-bottom:.5rem}
+.cta p{color:#c3cfe9;margin:0;max-width:52ch}
+.cta .btn-primary{box-shadow:none}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.85rem;
+  z-index:99;transition:.28s;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:16px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);border-color:var(--brand)}
+
+/* footer */
+footer.site{background:var(--ink);color:#aeb8d0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer a{color:#aeb8d0;font-size:.86rem;display:block;padding:.18rem 0;transition:color .2s}
+footer a:hover{color:var(--brand)}
+.foot-about p{font-size:.86rem;max-width:38ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;
+}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:grid}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 1.2rem 1.1rem;box-shadow:var(--shadow);
+    transform-origin:top;transform:scaleY(.6);opacity:0;pointer-events:none;
+    transition:.22s ease;
+  }
+  .nav-links.open{transform:scaleY(1);opacity:1;pointer-events:auto}
+  .nav-links a{padding:.6rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{max-width:none;width:100%;margin-left:0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.8rem;display:inline-flex}
+  .cta{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>小黄人b站短片内容周更 · <strong>2026年12月24日</strong> 更新</span>
+    <span>站内共收录 128 部短片 · 弹幕热梗 46 条</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="logo-mark">小黄</span>小黄人b站短片</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about" class="active">专区介绍</a>
+      <a href="#works">短片合集</a>
+      <a href="#analysis">二创解析</a>
+      <a href="#memory">时间线</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker"><i></i> B站二次创作观察站 · 2026 冬季版</span>
+          <h1>小黄人b站短片的<em>狂欢现场</em></h1>
+          <p class="lead">从一镜到底的整活剧场，到像素级还原的番外动画，B站上的小黄人短片早已自成一片生态。这里整理播放排行、弹幕热梗与创作者的幕后思路，帮你把每一次刷到的小黄人短片都看明白。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">浏览短片合集</a>
+            <a class="btn btn-ghost" href="#analysis">看二创解析</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=80" alt="小黄人b站短片合集封面展示，黄色调氛围的短片场记板与观众屏幕" loading="eager" width="900" height="675">
+          <div class="hero-badge">
+            <div>
+              <b>46</b>
+              <span>条弹幕热梗收录</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>128</b><span>在架小黄人短片</span></div>
+        <div class="stat"><b>2.7亿</b><span>累计播放量</span></div>
+        <div class="stat"><b>34</b><span>活跃二创作者</span></div>
+        <div class="stat"><b>9.4</b><span>站内平均评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">About</span>
+        <h2>为什么小黄人b站短片值得单独做一个专区</h2>
+        <p>它们不是简单的剪辑搬运，而是让原角色在中文语境里重新活一次。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=800&q=80" alt="二创动画师在绘图板前制作小黄人短片分镜" loading="lazy">
+            <span class="tag">创作生态</span>
+          </div>
+          <div class="card-body">
+            <h3>从搬运到原创的转向</h3>
+            <p>早期以片段拼接为主，如今更多创作者用逐帧动画、三维绑定乃至定格黏土重做桥段，把小黄人b站短片做成了独立作品。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=80" alt="弹幕与评论区界面特写，记录小黄人短片的热梗互动" loading="lazy">
+            <span class="tag">弹幕文化</span>
+          </div>
+          <div class="card-body">
+            <h3>弹幕就是二次编剧</h3>
+            <p>同一段三分钟的短片，弹幕会给出完全不同的解读。一句“台词已被弹幕接管”就能让老视频重新上热门，这正是小黄人短片的独特魅力。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=80" alt="手机横屏观看小黄人短片合集，展示移动端播放体验" loading="lazy">
+            <span class="tag">观看指南</span>
+          </div>
+          <div class="card-body">
+            <h3>三分钟一集的追更节奏</h3>
+            <p>短小、密集、笑点前置，是小黄人b站短片的通行配方。通勤路上刷完一整个合集，几乎成了不少观众的固定仪式。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Collection</span>
+        <h2>小黄人短片合集：按类型快速筛选</h2>
+        <p>点击标签筛选，或在右侧输入关键词，实时过滤你感兴趣的小黄人b站短片。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="anime" aria-pressed="false">原创动画</button>
+        <button class="chip" data-filter="meme" aria-pressed="false">鬼畜配音</button>
+        <button class="chip" data-filter="docu" aria-pressed="false">幕后纪录</button>
+        <button class="chip" data-filter="live" aria-pressed="false">真人还原</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索短片标题或热梗" aria-label="搜索小黄人短片">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card reveal" data-cat="anime" data-title="香蕉工厂的失踪案">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=800&q=80" alt="小黄人原创动画短片《香蕉工厂的失踪案》中的香蕉场景" loading="lazy">
+            <span class="tag">原创动画</span><span class="dur">03:12</span>
+          </div>
+          <div class="card-body">
+            <h3>香蕉工厂的失踪案</h3>
+            <p>三天工作量堆出的一镜到底，香蕉被偷以后全员进入侦探模式，结尾反转被弹幕称为“年度神坑”。</p>
+            <div class="card-meta"><span class="pill">动画</span><span>UP 主：黄胶带</span><span>播放 186万</span></div>
+            <div class="act-row">
+              <button class="act like" data-count="1286">👍 <span>1286</span></button>
+              <button class="act save">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="meme" data-title="当小黄人遇上中文配音">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=80" alt="配音话筒与录音棚场景，对应小黄人鬼畜配音短片" loading="lazy">
+            <span class="tag">鬼畜配音</span><span class="dur">02:48</span>
+          </div>
+          <div class="card-body">
+            <h3>当小黄人遇上中文配音</h3>
+            <p>方言配音接到原片节奏上，让整段对话变成了“办公室日常”，评论区自发整理出台词逐句对照表。</p>
+            <div class="card-meta"><span class="pill">配音</span><span>UP 主：棉被三号</span><span>播放 243万</span></div>
+            <div class="act-row">
+              <button class="act like" data-count="2043">👍 <span>2043</span></button>
+              <button class="act save">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="docu" data-title="逐帧重做三百格">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=800&q=80" alt="动画师在数位屏前逐帧绘制，纪录小黄人短片幕后制作过程" loading="lazy">
+            <span class="tag">幕后纪录</span><span class="dur">05:30</span>
+          </div>
+          <div class="card-body">
+            <h3>逐帧重做三百格</h3>
+            <p>把一段十五秒的镜头手绘重制，记录上色、补帧与返工全过程，展示了小黄人b站短片背后的耐心账本。</p>
+            <div class="card-meta"><span class="pill">纪录</span><span>UP 主：帧间手电</span><span>播放 92万</span></div>
+            <div class="act-row">
+              <button class="act like" data-count="763">👍 <span>763</span></button>
+              <button class="act save">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="live" data-title="宿舍版小黄人剧场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1527224857830-43a7acc85260?auto=format&fit=crop&w=800&q=80" alt="真人穿着黄色服装还原小黄人短片桥段的宿舍拍摄现场" loading="lazy">
+            <span class="tag">真人还原</span><span class="dur">04:05</span>
+          </div>
+          <div class="card-body">
+            <h3>宿舍版小黄人剧场</h3>
+            <p>用纸板搭出道具间，四个人的低成本实拍，靠肢体表演撑起节奏，被观众评为“还原度最高的真人小黄人短片”。</p>
+            <div class="card-meta"><span class="pill">真人</span><span>UP 主：七栋二层</span><span>播放 151万</span></div>
+            <div class="act-row">
+              <button class="act like" data-count="1132">👍 <span>1132</span></button>
+              <button class="act save">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="anime" data-title="迷你兵团的冬天">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=800&q=80" alt="雪景动画场景，对应小黄人原创短片《迷你兵团的冬天》" loading="lazy">
+            <span class="tag">原创动画</span><span class="dur">03:40</span>
+          </div>
+          <div class="card-body">
+            <h3>迷你兵团的冬天</h3>
+            <p>以季节为线索的温柔向二创，冷色调画面里塞满细节，被弹幕称作“看完想喝热可可的小黄人短片”。</p>
+            <div class="card-meta"><span class="pill">动画</span><span>UP 主：雪线之下</span><span>播放 118万</span></div>
+            <div class="act-row">
+              <button class="act like" data-count="958">👍 <span>958</span></button>
+              <button class="act save">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="meme" data-title="热梗接龙二十连">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=800&q=80" alt="快节奏剪辑画面，小黄人热梗接龙短片二十连片段" loading="lazy">
+            <span class="tag">鬼畜配音</span><span class="dur">04:52</span>
+          </div>
+          <div class="card-body">
+            <h3>热梗接龙二十连</h3>
+            <p>把一年内流行的二十个梗依次嵌进原片动作，卡点精准到帧，是理解小黄人b站短片梗文化的入门片。</p>
+            <div class="card-meta"><span class="pill">剪辑</span><span>UP 主：卡点机器</span><span>播放 207万</span></div>
+            <div class="act-row">
+              <button class="act like" data-count="1721">👍 <span>1721</span></button>
+              <button class="act save">★ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-hint" id="emptyHint">没有匹配到相关的小黄人短片，试试「动画」「配音」「纪录」等关键词。</div>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Analysis</span>
+        <h2>小黄人二创动画解析：笑点是如何被拆出来的</h2>
+        <p>把一部短片拆成节奏、动作和弹幕三层，才能看懂它为什么好笑。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=800&q=80" alt="小黄人二创动画解析中的节奏曲线与分镜拆解图示" loading="lazy">
+            <span class="tag">节奏分析</span>
+          </div>
+          <div class="card-body">
+            <h3>笑点前置的三段式结构</h3>
+            <p>多数高播放的小黄人b站短片遵循“五秒建立情境、十秒制造错位、结尾十秒反转”的节奏。前面不铺垫背景，直接让角色进入任务，观众无需了解设定也能立刻读懂。反过来，任何超过二十秒还在交代背景的作品，完播率都会明显下滑。这个规律在站内被不少创作者称为“小黄人三分钟法则”。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80" alt="观众在弹幕互动中讨论小黄人短片解读的社区场景" loading="lazy">
+            <span class="tag">弹幕解读</span>
+          </div>
+          <div class="card-body">
+            <h3>弹幕如何改写一部短片</h3>
+            <p>同一段动作，弹幕会叠加出完全不同的笑点。有人注意到背景里一闪而过的道具位移，有人给角色配上另一句台词，于是原本只是配角的片段被反复回拉。小黄人b站短片的传播，往往不靠单一作品，而靠弹幕接力把不同的解读连成一条线。这也是为什么老片子会在年末重新冲上热榜。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=80" alt="三维绑定与材质渲染界面，对应小黄人短片的动画技术解析" loading="lazy">
+            <span class="tag">制作技术</span>
+          </div>
+          <div class="card-body">
+            <h3>低成本也能做出高级感</h3>
+            <p>创作者普遍采用“局部精细”的策略：只对画面中心两三个角色做高精度绑定，背景用低面数模型加景深虚化。灯光上以单一暖色主光配冷色环境光，就能还原出接近正片的质感。对于手绘路线，则更强调线条稳定与补帧位置，把有限体力留在动作爆发点上。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=80" alt="创作者在讨论会上交流小黄人短片创作经验" loading="lazy">
+            <span class="tag">创作者访谈</span>
+          </div>
+          <div class="card-body">
+            <h3>“先想弹幕，再想画面”</h3>
+            <p>几位长期做小黄人短片的创作者不约而同提到：剧本阶段就会预设观众会在哪一帧打出什么弹幕。留白、停顿、重复动作，都是为弹幕准备的“接口”。这种提前设计互动的思路，让作品从单向输出变成一场共同完成的笑料拼装。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMORY / TIMELINE -->
+  <section id="memory">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Timeline</span>
+        <h2>小黄人短片在B站的几个关键节点</h2>
+        <p>从搬运剪辑到原创生态，回头看这条曲线的每一次拐点。</p>
+      </div>
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <time>2021 · 起步期</time>
+          <h3>片段搬运与字幕共创</h3>
+          <p>最早的小黄人b站短片以原片切片加中文字幕为主，观众在评论区互相补全设定，形成了第一批稳定的追更群体。</p>
+        </div>
+        <div class="tl-item">
+          <time>2023 · 爆发期</time>
+          <h3>鬼畜配音带动第一波破圈</h3>
+          <p>方言配音与节奏卡点结合，让小黄人短片播放量首次突破两百万，也催生了固定的热梗目录。</p>
+        </div>
+        <div class="tl-item">
+          <time>2025 · 工业化期</time>
+          <h3>团队化生产与系列化更新</h3>
+          <p>部分创作者组成三到五人的小团队，形成分镜、绑定、配音的分工流水线，小黄人短片合集开始以季为单位更新。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 · 当下</time>
+          <h3>互动设计与弹幕预设成为标配</h3>
+          <p>把弹幕反应写进分镜的创作方法被普遍采用，年末的合集专题播放量持续攀升，成为B站二次创作里辨识度很高的一个分支。</p>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem" class="reveal">
+        <div class="sec-head" style="margin-bottom:1rem">
+          <h3 style="font-size:1.1rem">站内高频标签</h3>
+        </div>
+        <div class="tags">
+          <span class="tag-item"><b>#</b> 香蕉危机</span>
+          <span class="tag-item"><b>#</b> 一镜到底</span>
+          <span class="tag-item"><b>#</b> 方言配音</span>
+          <span class="tag-item"><b>#</b> 逐帧重制</span>
+          <span class="tag-item"><b>#</b> 宿舍实拍</span>
+          <span class="tag-item"><b>#</b> 三分钟法则</span>
+          <span class="tag-item"><b>#</b> 弹幕接管</span>
+          <span class="tag-item"><b>#</b> 反转结尾</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于小黄人b站短片的常见问答</h2>
+        <p>新手观众和刚起步的创作者最常问的几个问题。</p>
+      </div>
+      <div class="faq reveal">
+        <div class="faq-item">
+          <button class="faq-q">小黄人b站短片和官方短片有什么区别？<span class="ico">+</span></button>
+          <div class="faq-a"><p>官方短片由动画工作室制作，流程规范、时长稳定；B站短片多是观众与创作者基于角色做的二次表达，更强调本地化的笑点、配音和弹幕互动，形态也自由得多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">做一部小黄人短片大概需要哪些工具？<span class="ico">+</span></button>
+          <div class="faq-a"><p>手绘路线可用平板配逐帧软件加剪辑软件；三维路线则需要建模、绑定与渲染工具，配音部分通常用驻极体话筒加降噪即可完成。关键不是设备，而是分镜和节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">弹幕热梗会过时吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>梗有生命周期，但结构性的笑点不会。把热梗当作表层材料、把节奏和错位当作骨架，作品的生命周期会明显更长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">新观众应该从哪个合集看起？<span class="ico">+</span></button>
+          <div class="faq-a"><p>建议先看时长三到五分钟、结构完整的中等体量作品，例如《香蕉工厂的失踪案》这类一镜到底的短片，理解节奏后再去看快剪类的热梗合集。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2>把小黄人b站短片收藏进你的追更列表</h2>
+          <p>每周更新一次合集榜单与解析笔记，收藏本页后随时回看。喜欢哪一部，点个赞告诉创作者。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给同好</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>小黄人b站短片</h4>
+        <p>一个专注整理小黄人短片合集与二创动画解析的内容专区，帮助观众读懂弹幕热梗，也帮助创作者找到节奏灵感。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#about">专区介绍</a>
+        <a href="#works">短片合集</a>
+        <a href="#analysis">二创解析</a>
+        <a href="#memory">时间线</a>
+      </div>
+      <div>
+        <h4>热门内容</h4>
+        <a href="#works">香蕉工厂的失踪案</a>
+        <a href="#works">当小黄人遇上中文配音</a>
+        <a href="#works">逐帧重做三百格</a>
+        <a href="#works">宿舍版小黄人剧场</a>
+      </div>
+      <div>
+        <h4>更新说明</h4>
+        <p style="font-size:.86rem;margin:0">内容每自然周更新一次，最近更新日期为 2026年12月24日。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小黄人b站短片 · 内容仅供交流参考</span>
+      <span>关键词：小黄人b站短片 / 小黄人短片合集 / 小黄人二创动画</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navLinks.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#workGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var text=(card.textContent||'').toLowerCase();
+      var matchCat=(activeFilter==='all'||cat===activeFilter);
+      var matchQ=(!q)||title.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=matchCat&&matchQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var num=btn.querySelector('span');
+      num.textContent=liked?(base+1):base;
+      if(liked)showToast('已为这部小黄人短片点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入追更列表':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var panel=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      panel.style.maxHeight=open?panel.scrollHeight+'px':'0px';
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，去分享给同好吧');},function(){showToast(url);});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast(url);}
+      document.body.removeChild(t);
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享到社交平台');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=['about','works','analysis','memory','faq'];
+  var navAnchors=navLinks.querySelectorAll('a');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current=sections[0];
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos)current=id;
+    });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
